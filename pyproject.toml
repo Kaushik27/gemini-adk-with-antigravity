@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-agent"
+version = "0.1.0"
+description = "ADK expense approval agent example"
+authors = [{name = "Kaushik Mandal", email = "kaushik@example.com"}]
+requires-python = ">=3.10"
+dependencies = [
+    "google-agents-cli>=0.5",
+    "google-cloud-bigquery>=3.0",
+    "google-cloud-storage>=2.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
